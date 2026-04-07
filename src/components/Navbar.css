@@ -1,0 +1,21 @@
+.navbar {
+  background-color: #333;
+  padding: 10px;
+}
+
+.navbar ul {
+  display: flex;
+  justify-content: center;
+  list-style: none;
+  gap: 20px;
+}
+
+.navbar li {
+  color: white;
+  cursor: pointer;
+}
+
+.navbar li.active {
+  color: yellow;
+  font-weight: bold;
+}
